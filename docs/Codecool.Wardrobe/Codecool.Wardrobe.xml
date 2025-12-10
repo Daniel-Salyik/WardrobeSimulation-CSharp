@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Codecool.Wardrobe</name>
+    </assembly>
+    <members>
+        <member name="M:Codecool.Wardrobe.Program.Main(System.String[])">
+            <summary>
+                Entry point
+            </summary>
+            <param name="args"></param>
+        </member>
+    </members>
+</doc>
